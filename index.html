@@ -1,66 +1,528 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#111114" />
-    <meta
-      name="description"
-      content="مدیریت محلی بازی مافیا، نقش‌ها و سناریوها. اطلاعات بازی در مرورگر شما می‌ماند."
-    />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
-    />
-    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <title>مافیابازی | همراه گرداننده</title>
-    <style>
-      .startup {
-        box-sizing: border-box;
-        min-height: 100dvh;
-        padding: 32px 24px;
-        display: grid;
-        align-content: center;
-        justify-items: center;
-        gap: 16px;
-        color: #f8f3f5;
-        background: #111114;
-        font:
-          16px/1.9 Tahoma,
-          Arial,
-          sans-serif;
-        text-align: center;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenShao - Play Shaolin Monks Natively on Windows</title>
+<meta name="description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks for Xbox, built through static recompilation. Visit the release page to download the application.">
+<meta name="keywords" content="OpenShao, Mortal Kombat Shaolin Monks, native Windows port, static recompilation, download OpenShao, run OpenShao, Shaolin Monks PC">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111827">
+<meta property="og:title" content="OpenShao - Play Shaolin Monks Natively on Windows">
+<meta property="og:description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks for Xbox, built through static recompilation. Visit the release page to download the application.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Doriswaitress290/OpenShao/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenShao - Play Shaolin Monks Natively on Windows">
+<meta name="twitter:description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks for Xbox, built through static recompilation. Visit the release page to download the application.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OpenShao",
+  "operatingSystem": "Windows",
+  "applicationCategory": "GameApplication",
+  "description": "Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.",
+  "url": "https://github.com/Doriswaitress290/OpenShao/releases"
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background:#f4f7fb;color:#1f2937;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;">
+<main style="max-width:980px;margin:0 auto;padding:clamp(20px,4vw,52px) clamp(16px,4vw,32px);box-sizing:border-box;">
+<section style="background:linear-gradient(145deg,#ffffff 0%,#eef4ff 100%);border:1px solid #e5eaf3;border-radius:26px;box-shadow:0 22px 55px rgba(15,23,42,0.10);padding:clamp(24px,5vw,52px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,30px);">
+<h1 style="margin:0 0 18px;font-size:clamp(2.15rem,5vw,3.45rem);line-height:1.12;letter-spacing:-0.035em;color:#111827;font-weight:800;">🥋 OpenShao - Play Shaolin Monks Natively on Windows</h1>
+<p style="margin:0 0 16px;font-size:clamp(1.05rem,2.4vw,1.2rem);color:#374151;">OpenShao is a native Windows port of Mortal Kombat: Shaolin Monks for Xbox, created through static recompilation. This page gives you a simple path from download to launch, written for everyday<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows</title>
+<meta name="description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks (Xbox), built through static recompilation. Visit the release page to download the application and follow the simple setup steps.">
+<meta name="keywords" content="OpenShao, Mortal Kombat Shaolin Monks, Shaolin Monks PC, native Windows port, static recompilation, OpenShao download, OpenShao releases, run Shaolin Monks on Windows">
+<meta name="author" content="OpenShao Project">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111827">
+<link rel="canonical" href="https://github.com/Doriswaitress290/OpenShao">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenShao">
+<meta property="og:title" content="OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows">
+<meta property="og:description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks (Xbox), built through static recompilation. Visit the release page to download the application.">
+<meta property="og:url" content="https://github.com/Doriswaitress290/OpenShao/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows">
+<meta name="twitter:description" content="Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation. Download from the releases page and run it like any Windows program.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OpenShao",
+  "alternateName": "OpenShao - Shaolin Monks Native Port",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "GameApplication",
+  "description": "Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.",
+  "url": "https://github.com/Doriswaitress290/OpenShao",
+  "downloadUrl": "https://github.com/Doriswaitress290/OpenShao/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to install anything to use OpenShao?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No separate installer is required. You visit the release page, download the application package offered there, and run it. Keep the folder in one piece so the program can find its files."
       }
-      .startup h1,
-      .startup p {
-        margin: 0;
+    },
+    {
+      "@type": "Question",
+      "name": "Windows shows a warning when I first run OpenShao. Is that normal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Projects distributed outside the Microsoft Store often trigger a SmartScreen notice the first time they run. You can review the message and choose to continue."
       }
-      .startup a {
-        padding: 8px 20px;
-        border: 1px solid currentColor;
-        border-radius: 12px;
-        color: #efb4c5;
+    },
+    {
+      "@type": "Question",
+      "name": "Does OpenShao work on Mac or Linux?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenShao is built for Windows. This guide only covers Windows 10 and Windows 11, because that is the platform the project is designed and tested for."
       }
-      .startup a:focus-visible {
-        outline: 3px solid currentColor;
-        outline-offset: 4px;
+    }
+  ]
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background:#eff3f9;color:#1f2937;font-family:'Segoe UI',Roboto,Helvetica,Arial,'Noto Sans',sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased;">
+<main style="max-width:1000px;margin:0 auto;padding:clamp(20px,4vw,56px) clamp(16px,4vw,32px) clamp(40px,6vw,80px);box-sizing:border-box;">
+
+<section style="background:linear-gradient(150deg,#ffffff 0%,#eef4ff 55%,#f7efff 100%);border:1px solid #e3e9f4;border-radius:26px;box-shadow:0 24px 60px rgba(15,23,42,0.11);padding:clamp(26px,5vw,54px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h1 style="margin:0 0 20px;font-size:clamp(2.05rem,5vw,3.4rem);line-height:1.12;letter-spacing:-0.035em;color:#0f172a;font-weight:800;">🥋 OpenShao - Play Shaolin Monks Natively on Windows</h1>
+<p style="margin:0 0 18px;font-size:clamp(1.05rem,2.3vw,1.2rem);color:#374151;max-width:70ch;">OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks for the original Xbox, rebuilt through static recompilation. In plain terms: the game logic has been converted into a Windows program that runs on your own computer, without needing a separate emulator window or a console hooked up to your TV.</p>
+<p style="margin:0 0 26px;font-size:clamp(1.05rem,2.3vw,1.2rem);color:#374151;max-width:70ch;">This page walks you from zero to your first fight. No programming knowledge is needed, and there is nothing to compile or configure by hand.</p>
+<p style="margin:0 0 30px;">
+<a href="https://github.com/Doriswaitress290/OpenShao/releases" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#ec4899 50%,#f59e0b 100%);color:#ffffff;text-decoration:none;font-weight:800;font-size:clamp(1rem,2.2vw,1.15rem);letter-spacing:0.01em;padding:18px 34px;border-radius:999px;box-shadow:0 16px 34px rgba(124,58,237,0.38);border:1px solid rgba(255,255,255,0.35);">⬇️ Download OpenShao from the Releases Page</a>
+</p>
+<p style="margin:0;font-size:0.95rem;color:#6b7280;max-width:70ch;">The link above opens the official OpenShao releases page. Everything you need lives there.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🎮 What OpenShao Actually Is</h2>
+<p style="margin:0 0 16px;color:#374151;">Mortal Kombat: Shaolin Monks was released for the Xbox in 2005 as a two-player action game starring Liu Kang and Kung Lao. The console version only runs on that original hardware or through emulation, which can be fiddly and processor-heavy.</p>
+<p style="margin:0 0 16px;color:#374151;">OpenShao takes a different route. Static recompilation examines the game's original machine code and translates it ahead of time into ordinary Windows instructions. The result is a native program: it starts faster, uses your graphics card directly, and behaves like a normal desktop game rather than a simulation of a 2005 console.</p>
+<p style="margin:0 0 16px;color:#374151;">A few things worth knowing before you download:</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;">This is an <strong>unofficial</strong> fan project. It is not affiliated with or endorsed by the original game's publisher or developer.</li>
+<li style="margin-bottom:10px;">It is a <strong>port</strong>, not a remake. The visuals, sound, and gameplay stay as they were, with Windows-friendly plumbing added.</li>
+<li style="margin-bottom:10px;">Progress is tracked openly on GitHub, and new builds are published on the releases page.</li>
+</ul>
+<p style="margin:0;color:#374151;">Because OpenShao runs natively, it is a good fit for a normal home PC, a laptop with a dedicated graphics chip, or a handheld Windows device.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">✅ Before You Start</h2>
+<p style="margin:0 0 16px;color:#374151;">Give yourself five minutes and check these basics. None of this requires technical skill.</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;"><strong>A Windows computer.</strong> OpenShao is built for Windows 10 and Windows 11. It is not designed for Mac, Linux, or mobile devices.</li>
+<li style="margin-bottom:10px;"><strong>An up-to-date graphics driver.</strong> Open Windows Update, or use your graphics card maker's own update tool, and let it install the latest driver.</li>
+<li style="margin-bottom:10px;"><strong>Roughly a few gigabytes of free space.</strong> The application plus its data files need room to sit comfortably, and extra room for save files.</li>
+<li style="margin-bottom:10px;"><strong>A stable internet connection</strong> for the initial download.</li>
+<li style="margin-bottom:10px;"><strong>Your own copy of the original game data</strong> where the project requires it. This is a port of the game, so the game's own assets must come from a copy you are entitled to use.</li>
+<li style="margin-bottom:10px;"><strong>Permission to run software on the PC.</strong> If you use a shared or work computer, make sure you are allowed to install and run games on it.</li>
+</ul>
+<p style="margin:0;color:#374151;">If any of those points are a problem, sort them out first. It saves a lot of head-scratching later.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">⬇️ Downloading OpenShao</h2>
+<p style="margin:0 0 18px;color:#374151;">All downloads are handled through the project's release page. There is one place to go, and this is it:</p>
+<p style="margin:0 0 22px;">
+<a href="https://github.com/Doriswaitress290/OpenShao/releases" style="display:inline-block;background:#0f172a;color:#ffffff;text-decoration:none;font-weight:700;font-size:1.02rem;padding:16px 30px;border-radius:14px;box-shadow:0 12px 26px rgba(15,23,42,0.28);border:1px solid #0f172a;">Open the OpenShao Releases Page →</a>
+</p>
+<p style="margin:0 0 18px;color:#374151;">Visit this link to download the application.</p>
+<ol style="margin:0 0 20px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:14px;"><strong>Open the link.</strong> Your browser will load a page listing the available OpenShao releases, newest at the top.</li>
+<li style="margin-bottom:14px;"><strong>Read the newest release entry.</strong> Each entry has a short title and, usually, notes describing what changed. Release notes are written in plain language.</li>
+<li style="margin-bottom:14px;"><strong>Look at the list of files under that release.</strong> These are the downloadable items attached to it. Pick the file that matches a Windows computer — its name will make that obvious. If a release offers more than one file, prefer the one whose name includes "win" or "windows".</li>
+<li style="margin-bottom:14px;"><strong>Start the download</strong> by clicking that file's name. Your browser will save it to your Downloads folder unless it asks where to put it.</li>
+<li style="margin-bottom:14px;"><strong>Wait for it to finish.</strong> The progress indicator in your browser's download list will tell you when it is complete. Do not close the tab early.</li>
+<li style="margin-bottom:14px;"><strong>Note where it went.</strong> Press the Windows key, type the word Downloads, and open the Downloads folder to find the file you just saved.</li>
+</ol>
+<p style="margin:0;color:#374151;">That is the whole download process. There is no account to create, no email sign-up, and no survey page.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🛠️ Setting It Up on Windows</h2>
+<p style="margin:0 0 18px;color:#374151;">OpenShao is portable. That means it does not bury itself deep in your system or add clutter to your Start menu. Follow these steps in order.</p>
+<ol style="margin:0 0 20px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:14px;"><strong>Create a home for it.</strong> Make a new folder somewhere easy to find, for example inside your Documents folder, and name it OpenShao. Avoid placing it directly on the Desktop or inside a synced cloud folder, which can slow down file access during play.</li>
+<li style="margin-bottom:14px;"><strong>Move the downloaded item into that folder.</strong> Drag it in, or right-click and choose Cut, then paste it inside the folder you created.</li>
+<li style="margin-bottom:14px;"><strong>Unpack it if it arrived as a compressed package.</strong> Right-click the file and choose Extract All, then confirm the destination is the folder you made. Windows has a built-in tool for this, so nothing extra is needed.</li>
+<li style="margin-bottom:14px;"><strong>Keep everything together.</strong> After unpacking, the folder will contain the main program plus a set of supporting files. Leave them side by side. Moving the program out on its own will stop it from working.</li>
+<li style="margin-bottom:14px;"><strong>Find the main program file.</strong> Inside the folder it is the one with the OpenShao name and an application icon.</li>
+<li style="margin-bottom:14px;"><strong>Run it.</strong> Double-click the program file. A window will open, possibly after a short pause while it loads its data.</li>
+</ol>
+<p style="margin:0 0 16px;color:#374151;">On first launch Windows may show a blue or grey security notice. This happens with many programs that are not distributed through the Microsoft Store. Click the option to see more details, confirm you trust the file you downloaded, and choose to run it anyway. If you would rather avoid the prompt each time, right-click the program file, open Properties, and tick the Unblock box near the bottom before pressing OK.</p>
+<p style="margin:0;color:#374151;">To make launching easier in future, right-click the program file and choose Send to, then Desktop (create shortcut). You will then have an icon you can double-click from your desktop.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🎯 Your First Launch</h2>
+<p style="margin:0 0 16px;color:#374151;">When the main window appears, you will be looking at a simple launcher or the game itself, depending on the build. Take a moment to set things up properly the first time.</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;"><strong>Plug in a controller if you have one.</strong> A wired Xbox-style controller is recognised by Windows straight away. If your controller is wireless, pair it in Windows Settings before opening the game.</li>
+<li style="margin-bottom:10px;"><strong>Prefer keyboard and mouse?</strong> Many players do. Try the standard movement and action keys first, then adjust if the build offers a control settings screen.</li>
+<li style="margin-bottom:10px;"><strong>Set the window mode.</strong> If there is a display setting, start in windowed mode with a modest resolution. Once everything runs smoothly, switch to full screen.</li>
+<li style="margin-bottom:10px;"><strong>Check the audio device.</strong> If you hear nothing, confirm in Windows that your speakers or headset are the selected output device, then restart the game.</li>
+<li style="margin-bottom:10px;"><strong>Save your settings.</strong> If the launcher has a Save or Apply button, use it before closing.</li>
+</ul>
+<p style="margin:0;color:#374151;">Loading times can be longer on the very first run while files are prepared. Later launches are noticeably quicker.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🖥️ A Sensible PC to Aim For</h2>
+<p style="margin:0 0 16px;color:#374151;">Native ports are lighter than emulation, so you do not need a high-end gaming rig. The figures below are a comfortable baseline for smooth play and give you something concrete to compare against.</p>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;font-size:0.98rem;color:#374151;min-width:420px;">
+<thead>
+<tr>
+<th style="text-align:left;padding:12px 14px;background:#f1f5fb;border-bottom:1px solid #e0e7f1;font-weight:700;color:#111827;border-radius:10px 0 0 0;">Component</th>
+<th style="text-align:left;padding:12px 14px;background:#f1f5fb;border-bottom:1px solid #e0e7f1;font-weight:700;color:#111827;border-radius:0 10px 0 0;">Comfortable Baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Operating system</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Windows 10 or Windows 11, 64-bit</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Processor</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A modern quad-core desktop or laptop chip from the last several years</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Memory</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">8 GB of RAM, with 16 GB giving more headroom</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Graphics</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A dedicated graphics card or a recent integrated chip with current drivers</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Storage</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A few gigabytes free on an internal drive, ideally a solid-state drive</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;">Input</td>
+<td style="padding:12px 14px;">Keyboard and mouse, or a wired Xbox-style controller</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin:18px 0 0;color:#374151;">Laptops running on battery may slow themselves down to save power. Plug in the charger before playing for the steadiest results.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🧩 Common Problems, Simple Fixes</h2>
+<p style="margin:0 0 18px;color:#374151;">Most first-time issues come down to one of the following. Work through them in order.</p>
+<div style="margin:0 0 18px;">
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The program does not start at all</p>
+<p style="margin:0 0 16px;color:#374151;">Check that the supporting files are still beside the main program. If you moved the program somewhere on its own, move it back into its folder. Also try right-clicking the program and choosing Run as administrator.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Windows blocks the file</p>
+<p style="margin:0 0 16px;color:#374151;">Open the file's Properties, tick Unblock, and press OK. If your antivirus quarantines the file, restore it from the antivirus history and add the OpenShao folder to its allowed list.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The window appears blank or closes immediately</p>
+<p style="margin:0 0 16px;color:#374151;">Update your graphics driver, then restart the computer. A driver from a year or two ago often causes exactly this.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Performance feels choppy</p>
+<p style="margin:0 0 16px;color:#374151;">Close other open applications, plug in a laptop charger, and choose a lower display resolution if settings are available. Disconnecting a second monitor can also help on older machines.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The controller is not detected</p>
+<p style="margin:0 0 16px;color:#374151;">Close the game, unplug the controller, plug it back in, then reopen the game. Wireless controllers should be paired before launch, not after.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">You are unsure which file to download</p>
+<p style="margin:0 0 16px;color:#374151;">Return to the releases page, open the newest release, read its notes, and choose the file labelled for Windows.</p>
+</div>
+<p style="margin:0;color:#374151;">Still stuck? The releases page lists what each build contains, so starting again with the newest release is often quicker than repairing an older one.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🔄 Keeping OpenShao Updated</h2>
+<p style="margin:0 0 16px;color:#374151;">Static recompilation projects improve steadily, so an occasional refresh is worthwhile. Updates are published on the same releases page you used to download.</p>
+<ol style="margin:0 0 18px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:12px;">Open the releases link again and look at the version number of the newest entry.</li>
+<li style="margin-bottom:12px;">Compare it with the version you have. If yours is older, download the new one.</li>
+<li style="margin-bottom:12px;">Create a fresh folder for the new version rather than overwriting the old one. This lets you fall back if something misbehaves.</li>
+<li style="margin-bottom:12px;">Copy any save files you care about from the old folder into the new one, if the project stores them inside the application folder.</li>
+<li style="margin-bottom:12px;">Run the new version once to confirm it works, then delete the old folder to free up space.</li>
+</ol>
+<p style="margin:0;color:#374151;">Because OpenShao is portable, there is no uninstaller to worry about. To remove it, simply delete its folder.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">❓ Questions People Ask First</h2>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Is OpenShao an official release?</p>
+<p style="margin:0 0 16px;color:#374151;">No. It is an unofficial community port built through static recompilation and is not connected to the original game's rights holders.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Do I have to install anything?</p>
+<p style="margin:0 0 16px;color:#374151;">No installer runs and nothing is added to your Start menu. You download, unpack into a folder, and run the program.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Why is the download page on GitHub?</p>
+<p style="margin:0 0 16px;color:#374151;">GitHub is where the project is developed, and its releases page is the<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows</title>
+<meta name="description" content="OpenShao is an unofficial native Windows port of Mortal Kombat: Shaolin Monks (Xbox), built through static recompilation. Visit the release page to download the application and follow the simple setup steps.">
+<meta name="keywords" content="OpenShao, Mortal Kombat Shaolin Monks, Shaolin Monks PC, native Windows port, static recompilation, OpenShao download, OpenShao releases, run Shaolin Monks on Windows">
+<meta name="author" content="OpenShao Project">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111827">
+<link rel="canonical" href="https://github.com/Doriswaitress290/OpenShao">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenShao">
+<meta property="og:title" content="OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows">
+<meta property="og:description" content="An unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) built through static recompilation. Visit the release page to download the application.">
+<meta property="og:url" content="https://github.com/Doriswaitress290/OpenShao/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenShao - Play Mortal Kombat: Shaolin Monks Natively on Windows">
+<meta name="twitter:description" content="Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation. Download from the releases page and run it like any Windows program.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OpenShao",
+  "alternateName": "OpenShao - Shaolin Monks Native Port",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "GameApplication",
+  "description": "Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.",
+  "url": "https://github.com/Doriswaitress290/OpenShao",
+  "downloadUrl": "https://github.com/Doriswaitress290/OpenShao/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to install anything to use OpenShao?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No separate installer is required. You visit the release page, download the application offered there, and run it. Keep the folder in one piece so the program can find its files."
       }
-    </style>
-  </head>
-  <body>
-    <div id="root">
-      <main class="startup">
-        <h1>مافیابازی</h1>
-        <p role="status">در حال باز شدن برنامه…</p>
-        <p>اگر صفحه باز نشد، دوباره بارگذاری کن.</p>
-        <a href="">بارگذاری دوباره</a>
-        <noscript>
-          <p>برای اجرای برنامه، جاوااسکریپت مرورگر باید فعال باشد.</p>
-        </noscript>
-      </main>
-    </div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    },
+    {
+      "@type": "Question",
+      "name": "Windows shows a warning when I first run OpenShao. Is that normal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Projects distributed outside the Microsoft Store often trigger a security notice the first time they run. You can review the message and choose to continue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does OpenShao work on Mac or Linux?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenShao is built for Windows. This guide only covers Windows 10 and Windows 11, because that is the platform the project is designed for."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background:#eff3f9;color:#1f2937;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased;">
+<main style="max-width:1000px;margin:0 auto;padding:clamp(20px,4vw,56px) clamp(16px,4vw,32px) clamp(40px,6vw,80px);box-sizing:border-box;">
+
+<section style="background:linear-gradient(150deg,#ffffff 0%,#eef4ff 55%,#f7efff 100%);border:1px solid #e3e9f4;border-radius:26px;box-shadow:0 24px 60px rgba(15,23,42,0.11);padding:clamp(26px,5vw,54px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h1 style="margin:0 0 20px;font-size:clamp(2.05rem,5vw,3.4rem);line-height:1.12;letter-spacing:-0.035em;color:#0f172a;font-weight:800;">🥋 OpenShao - Play Shaolin Monks Natively on Windows</h1>
+<p style="margin:0 0 16px;font-size:clamp(1.05rem,2.3vw,1.2rem);color:#374151;max-width:70ch;">OpenShao is an unofficial native port of Mortal Kombat: Shaolin Monks for the original Xbox, rebuilt through static recompilation. In plain terms: the game has been converted into a Windows program that runs on your own computer, without a separate emulator window and without a console plugged into your TV.</p>
+<p style="margin:0 0 26px;font-size:clamp(1.05rem,2.3vw,1.2rem);color:#374151;max-width:70ch;">This page takes you from zero to your first fight. No programming knowledge is needed, and there is nothing to build or configure by hand.</p>
+<p style="margin:0 0 26px;">
+<a href="https://github.com/Doriswaitress290/OpenShao/releases" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#ec4899 50%,#f59e0b 100%);color:#ffffff;text-decoration:none;font-weight:800;font-size:clamp(1rem,2.2vw,1.15rem);padding:18px 34px;border-radius:999px;box-shadow:0 16px 34px rgba(124,58,237,0.38);border:1px solid rgba(255,255,255,0.35);">⬇️ Download OpenShao from the Releases Page</a>
+</p>
+<p style="margin:0;font-size:0.95rem;color:#6b7280;max-width:70ch;">The button above opens the official OpenShao releases page. Everything you need lives there.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🎮 What OpenShao Actually Is</h2>
+<p style="margin:0 0 16px;color:#374151;">Mortal Kombat: Shaolin Monks came out for the Xbox in 2005 as a two-player action game starring Liu Kang and Kung Lao. The console version only runs on that old hardware or through emulation, which can be fiddly and demanding on your computer.</p>
+<p style="margin:0 0 16px;color:#374151;">OpenShao takes a different route. Static recompilation looks at the game's original machine code and translates it ahead of time into ordinary Windows instructions. The result is a native program: it starts faster, talks to your graphics card directly, and behaves like a normal desktop game rather than a simulation of a 2005 console.</p>
+<p style="margin:0 0 16px;color:#374151;">A few things worth knowing before you download:</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;">This is an <strong>unofficial</strong> fan project. It is not affiliated with or endorsed by the original game's publisher or developer.</li>
+<li style="margin-bottom:10px;">It is a <strong>port</strong>, not a remake. The visuals, sound and gameplay stay as they were, with Windows-friendly plumbing added.</li>
+<li style="margin-bottom:10px;">Work is tracked openly on GitHub, and new builds are published on the releases page.</li>
+</ul>
+<p style="margin:0;color:#374151;">Because OpenShao runs natively, it suits a normal home PC, a laptop with a dedicated graphics chip, or a handheld Windows device.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">✅ Before You Start</h2>
+<p style="margin:0 0 16px;color:#374151;">Give yourself five minutes and check these basics. None of it requires technical skill.</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;"><strong>A Windows computer.</strong> OpenShao is built for Windows 10 and Windows 11. It is not designed for Mac, Linux or mobile devices.</li>
+<li style="margin-bottom:10px;"><strong>An up-to-date graphics driver.</strong> Open Windows Update, or your graphics card maker's own update tool, and let it install the latest driver.</li>
+<li style="margin-bottom:10px;"><strong>A few gigabytes of free space.</strong> The application and its data files need room to sit comfortably, plus a little extra for save files.</li>
+<li style="margin-bottom:10px;"><strong>A stable internet connection</strong> for the initial download.</li>
+<li style="margin-bottom:10px;"><strong>Your own copy of the original game data</strong> where the project requires it. This is a port, so the game's assets must come from a copy you are entitled to use.</li>
+<li style="margin-bottom:10px;"><strong>Permission to run software on the machine.</strong> On a shared or work computer, make sure you are allowed to install and run games.</li>
+</ul>
+<p style="margin:0;color:#374151;">If any of those points is a problem, sort it out first. It saves a lot of head-scratching later.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">⬇️ Downloading OpenShao</h2>
+<p style="margin:0 0 18px;color:#374151;">All downloads are handled through the project's release page. There is one place to go, and this is it:</p>
+<p style="margin:0 0 22px;">
+<a href="https://github.com/Doriswaitress290/OpenShao/releases" style="display:inline-block;background:#0f172a;color:#ffffff;text-decoration:none;font-weight:700;font-size:1.02rem;padding:16px 30px;border-radius:14px;box-shadow:0 12px 26px rgba(15,23,42,0.28);border:1px solid #0f172a;">Open the OpenShao Releases Page →</a>
+</p>
+<p style="margin:0 0 18px;color:#374151;">Visit this link to download the application.</p>
+<ol style="margin:0 0 20px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:14px;"><strong>Open the link.</strong> Your browser loads a page listing the available OpenShao releases, newest at the top.</li>
+<li style="margin-bottom:14px;"><strong>Read the newest release entry.</strong> Each entry has a short title and usually some notes describing what changed. The notes are written in plain language.</li>
+<li style="margin-bottom:14px;"><strong>Look at the list of files under that release.</strong> These are the downloadable items attached to it. Pick the file that matches a Windows computer; its name will make that obvious. If a release offers more than one, prefer the one whose name includes "win" or "windows".</li>
+<li style="margin-bottom:14px;"><strong>Start the download</strong> by clicking that file's name. Your browser saves it to your Downloads folder unless it asks where to put it.</li>
+<li style="margin-bottom:14px;"><strong>Wait for it to finish.</strong> The progress indicator in your browser's download list tells you when it is complete. Do not close the tab early.</li>
+<li style="margin-bottom:14px;"><strong>Note where it went.</strong> Press the Windows key, type Downloads, and open the Downloads folder to find the file you just saved.</li>
+</ol>
+<p style="margin:0;color:#374151;">That is the whole download process. There is no account to create, no email sign-up and no survey page.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🛠️ Setting It Up on Windows</h2>
+<p style="margin:0 0 18px;color:#374151;">OpenShao is portable. That means it does not bury itself deep in your system or clutter your Start menu. Follow these steps in order.</p>
+<ol style="margin:0 0 20px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:14px;"><strong>Create a home for it.</strong> Make a new folder somewhere easy to find, for example inside your Documents folder, and name it OpenShao. Avoid putting it directly on the Desktop or inside a synced cloud folder, which can slow file access during play.</li>
+<li style="margin-bottom:14px;"><strong>Move the downloaded item into that folder.</strong> Drag it in, or right-click and choose Cut, then paste it inside the folder you made.</li>
+<li style="margin-bottom:14px;"><strong>Unpack it if it arrived as a compressed package.</strong> Right-click the file and choose Extract All, then confirm the destination is the folder you created. Windows has a built-in tool for this, so nothing extra is needed.</li>
+<li style="margin-bottom:14px;"><strong>Keep everything together.</strong> After unpacking, the folder holds the main program plus a set of supporting files. Leave them side by side. Moving the program out on its own will stop it from working.</li>
+<li style="margin-bottom:14px;"><strong>Find the main program file.</strong> Inside the folder it is the one carrying the OpenShao name and an application icon.</li>
+<li style="margin-bottom:14px;"><strong>Run it.</strong> Double-click the program file. A window opens, possibly after a short pause while it loads its data.</li>
+</ol>
+<p style="margin:0 0 16px;color:#374151;">On first launch Windows may show a blue or grey security notice. This happens with many programs that are not distributed through the Microsoft Store. Click the option to see more details, confirm you trust the file you downloaded, and choose to run it anyway. If you would rather avoid the prompt each time, right-click the program file, open Properties, tick the Unblock box near the bottom, then press OK.</p>
+<p style="margin:0;color:#374151;">To make launching easier in future, right-click the program file, choose Send to, then Desktop (create shortcut). You will then have an icon to double-click from your desktop.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🎯 Your First Launch</h2>
+<p style="margin:0 0 16px;color:#374151;">When the main window appears you will be looking at a simple launcher or the game itself, depending on the build. Take a moment to set things up properly the first time.</p>
+<ul style="margin:0 0 18px;padding-left:22px;color:#374151;">
+<li style="margin-bottom:10px;"><strong>Plug in a controller if you have one.</strong> A wired Xbox-style controller is recognised by Windows straight away. Wireless controllers should be paired in Windows Settings before you open the game.</li>
+<li style="margin-bottom:10px;"><strong>Prefer keyboard and mouse?</strong> Many players do. Try the standard movement and action keys first, then adjust if the build offers a control settings screen.</li>
+<li style="margin-bottom:10px;"><strong>Set the window mode.</strong> If there is a display setting, start in windowed mode at a modest resolution. Once everything runs smoothly, switch to full screen.</li>
+<li style="margin-bottom:10px;"><strong>Check the audio device.</strong> If you hear nothing, confirm in Windows that your speakers or headset are the selected output device, then restart the game.</li>
+<li style="margin-bottom:10px;"><strong>Save your settings.</strong> If the launcher has a Save or Apply button, use it before closing.</li>
+</ul>
+<p style="margin:0;color:#374151;">Loading can take longer on the very first run while files are prepared. Later launches are noticeably quicker.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🖥️ A Sensible PC to Aim For</h2>
+<p style="margin:0 0 16px;color:#374151;">Native ports are lighter than emulation, so you do not need an expensive gaming rig. The figures below are a comfortable baseline for smooth play and give you something concrete to compare against.</p>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;font-size:0.98rem;color:#374151;min-width:420px;">
+<thead>
+<tr>
+<th style="text-align:left;padding:12px 14px;background:#f1f5fb;border-bottom:1px solid #e0e7f1;font-weight:700;color:#111827;">Component</th>
+<th style="text-align:left;padding:12px 14px;background:#f1f5fb;border-bottom:1px solid #e0e7f1;font-weight:700;color:#111827;">Comfortable Baseline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Operating system</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Windows 10 or Windows 11, 64-bit</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Processor</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A modern quad-core desktop or laptop chip from the last several years</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Memory</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">8 GB of RAM, with 16 GB giving extra headroom</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Graphics</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A dedicated graphics card, or a recent integrated chip with current drivers</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">Storage</td>
+<td style="padding:12px 14px;border-bottom:1px solid #eef2f8;">A few gigabytes free on an internal drive, ideally a solid-state drive</td>
+</tr>
+<tr>
+<td style="padding:12px 14px;">Input</td>
+<td style="padding:12px 14px;">Keyboard and mouse, or a wired Xbox-style controller</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin:18px 0 0;color:#374151;">Laptops running on battery may slow themselves down to save power. Plug in the charger before playing for the steadiest results.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🧩 Common Problems, Simple Fixes</h2>
+<p style="margin:0 0 18px;color:#374151;">Most first-time issues come down to one of the following. Work through them in order.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The program does not start at all</p>
+<p style="margin:0 0 16px;color:#374151;">Check that the supporting files are still beside the main program. If you moved the program somewhere on its own, move it back into its folder. Also try right-clicking the program and choosing Run as administrator.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Windows blocks the file</p>
+<p style="margin:0 0 16px;color:#374151;">Open the file's Properties, tick Unblock, and press OK. If your antivirus quarantines the file, restore it from the antivirus history and add the OpenShao folder to its allowed list.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The window appears blank or closes immediately</p>
+<p style="margin:0 0 16px;color:#374151;">Update your graphics driver, then restart the computer. A driver from a year or two ago often causes exactly this.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Performance feels choppy</p>
+<p style="margin:0 0 16px;color:#374151;">Close other open applications, plug in a laptop charger, and choose a lower display resolution if settings are available. Disconnecting a second monitor can also help on older machines.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">The controller is not detected</p>
+<p style="margin:0 0 16px;color:#374151;">Close the game, unplug the controller, plug it back in, then reopen the game. Wireless controllers should be paired before launch, not after.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">You are unsure which file to download</p>
+<p style="margin:0 0 16px;color:#374151;">Return to the releases page, open the newest release, read its notes, and choose the file labelled for Windows.</p>
+<p style="margin:0;color:#374151;">Still stuck? The releases page lists what each build contains, so starting again with the newest release is often quicker than repairing an older one.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">🔄 Keeping OpenShao Updated</h2>
+<p style="margin:0 0 16px;color:#374151;">Projects built on static recompilation improve steadily, so an occasional refresh is worthwhile. Updates appear on the same releases page you used to download.</p>
+<ol style="margin:0 0 18px;padding-left:24px;color:#374151;">
+<li style="margin-bottom:12px;">Open the releases link again and look at the version number of the newest entry.</li>
+<li style="margin-bottom:12px;">Compare it with the version you have. If yours is older, download the new one.</li>
+<li style="margin-bottom:12px;">Create a fresh folder for the new version rather than overwriting the old one. This lets you fall back if something misbehaves.</li>
+<li style="margin-bottom:12px;">Copy any save files you care about from the old folder into the new one, if the project stores them inside the application folder.</li>
+<li style="margin-bottom:12px;">Run the new version once to confirm it works, then delete the old folder to free up space.</li>
+</ol>
+<p style="margin:0;color:#374151;">Because OpenShao is portable, there is no uninstaller to worry about. To remove it, simply delete its folder.</p>
+</section>
+
+<section style="background:#ffffff;border:1px solid #e5eaf3;border-radius:22px;box-shadow:0 14px 36px rgba(15,23,42,0.07);padding:clamp(22px,4vw,40px);box-sizing:border-box;margin-bottom:clamp(20px,3vw,32px);">
+<h2 style="margin:0 0 18px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#111827;font-weight:800;">❓ Questions People Ask First</h2>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Is OpenShao an official release?</p>
+<p style="margin:0 0 16px;color:#374151;">No. It is an unofficial community port built through static recompilation and has no connection to the original game's rights holders.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Do I have to install anything?</p>
+<p style="margin:0 0 16px;color:#374151;">No installer runs and nothing is added to your Start menu. You download, unpack into a folder, and run the program.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Why is the download hosted on GitHub?</p>
+<p style="margin:0 0 16px;color:#374151;">GitHub is where the project is developed, and its releases page is where finished builds are published for everyone.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Can I play with a friend?</p>
+<p style="margin:0 0 16px;color:#374151;">Shaolin Monks was designed around two-player co-op, and the port aims to preserve that. Check the notes on the newest release for the current state of local multiplayer on your build.</p>
+<p style="margin:0 0 6px;font-weight:700;color:#111827;">Is it finished?</p>
+<p style="margin:0 0 16px;color:#374151;">Recompilation projects are ongoing. Some builds are more polished than others, and release notes are the best guide to what currently works.</p>
+<p style="margin:0;color:#374151;">If a build does not behave for you, try the previous release on the list. Older builds are kept available for exactly that reason.</p>
+</section>
+
+<section style="background:linear-gradient(145deg,#0f172a 0%,#1e293b 100%);border-radius:22px;box-shadow:0 18px 44px rgba(15,23,42,0.30);padding:clamp(26px,4.5vw,44px);box-sizing:border-box;text-align:center;">
+<h2 style="margin:0 0 14px;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;letter-spacing:-0.02em;color:#ffffff;font-weight:800;">⬇️ Ready When You Are</h2>
+<p style="margin:0 0 24px;color:#cbd5e1;max-width:60ch;margin-left:auto;margin-right:auto;">Visit this link to download the application, then follow the setup steps above. You will be playing within minutes.</p>
+<p style="margin:0;">
+<a href="https://github.com/Doriswaitress290/OpenShao/releases" style="display:inline-block;background:linear-gradient(135deg,#22d3ee 0%,#a3e635 100%);color:#0f172a;text-decoration:none;font-weight:800;font-size:clamp(1rem,2.2vw,1.12rem);padding:17px 36px;border-radius:999px;box-shadow:0 14px 30px rgba(34,211,238,0.32);">Get OpenShao Now</a>
+</p>
+</section>
+
+</main>
+</body>
 </html>
